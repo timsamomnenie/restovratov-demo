@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RESTOVRATOV — реставрация окон, дверей и лестниц</title>
+    <meta
+      name="description"
+      content="Бережный ремонт и покраска дерева в Москве, Санкт-Петербурге и регионах. Примеры реставрации, подбор покрытия и предварительная оценка по фото."
+    />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#242522" />
+    <link rel="icon" href="/restovratov-demo/favicon.svg" />
+    <link rel="preload" href="/restovratov-demo/fonts/Lora.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/restovratov-demo/fonts/Onest.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/restovratov-demo/style.css?v=6" />
+    <link rel="stylesheet" href="/restovratov-demo/atelier.css?v=1" />
+    <link rel="stylesheet" href="/restovratov-demo/motion.css?v=1" />
+    <link rel="stylesheet" href="/restovratov-demo/finish.css?v=2" />
+    <script defer src="/restovratov-demo/main.js?v=9"></script>
+  </head>
+  <body>
+    <a class="skip" href="#services">Перейти к услугам</a>
+    <main id="content">
+        <header id="siteHeader">
+          <a translate="no" class="brand" href="#top"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 42 48"
+              width="40"
+              height="46"
+              stroke="#e1bb82"
+              fill="none"
+              stroke-width="1.6"
+            >
+              <path
+                d="M3 44V21a18 18 0 0 1 36 0v23zm5 0V21a13 13 0 0 1 26 0v23M21 8v36M8 21h26M12 12l9 9 9-9M0 44h42"
+              /></svg
+            >RESTOVRATOV</a
+          >
+          <nav id="nav" aria-label="Разделы сайта">
+            <a href="#services">Услуги</a><a href="#projects">Наши работы</a><a href="#calc">Стоимость</a
+            ><a href="#about">О мастерской</a><a href="#org">Организациям</a><a href="#contacts">Контакты</a><a class="cabinet-link" href="/restovratov-demo/cabinet/">Личный кабинет</a>
+          </nav>
+          <a class="phone" aria-label="+7 (936) 236-10-00 — позвонить в мастерскую" href="tel:+79362361000"
+            ><svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M4 3l4-1 3 6-3 2q2 4 6 6l2-3 6 3-1 4q-1 3-7 0A22 22 0 0 1 4 10Q1 5 4 3Z" /></svg
+            >+7 (936) 236-10-00</a
+          ><button id="menu" aria-controls="nav" aria-label="Меню" aria-expanded="false">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M1 7h22M1 16h22" /></svg>
+          </button>
+        </header>
+      <div class="hero" id="top">
+        <div class="hero-image"><img
+          width="1024"
+          height="768"
+          id="back"
+          src="/restovratov-demo/o3.webp"
+          srcset="/restovratov-demo/o3.webp 1024w, /restovratov-demo/atelier.webp 1920w"
+          sizes="(min-width: 1101px) 48vw, 100vw"
+          alt="Деревянные окна в интерьере"
+          fetchpriority="high"
+        /></div>
+
+        <div class="intro">
+          <small>Реставрационная мастерская · DEMO / Концепция сайта</small>
+          <h1>Возвращаем дереву <br /><em>его красоту</em></h1>
+          <p>
+            Бережно восстанавливаем окна, двери, лестницы и детали интерьера, сохраняя характер дерева.
+          </p>
+          <div class="row">
+            <button class="btn" data-lead="Оценка по фото">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M3 6h4l2-3h6l2 3h4q2 0 2 2v11q0 2-2 2H3q-2 0-2-2V8q0-2 2-2Z" />
+                <circle cx="12" cy="13" r="4.3" /></svg
+              >Оценить реставрацию по фото</button
+            ><a class="btn outline" href="#projects">Посмотреть работы</a
+            ><a class="mobile-cost" href="#calc">Рассчитать стоимость</a>
+          </div>
+        </div>
+        <div class="controls">
+          <a href="#before" class="scroll"><i></i>До и после</a>
+          <div class="row">
+            <span id="caption" aria-live="polite">Деревянные окна</span
+            ><span id="track" aria-hidden="true"><i></i></span
+            ><button aria-label="Предыдущий кадр" id="prev">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" /></svg></button
+            ><button aria-label="Следующий кадр" id="next">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="trust">
+        <div>
+          <svg aria-hidden="true" viewBox="0 0 40 40">
+            <circle cx="20" cy="20" r="17" />
+            <path d="M20 8v12l8 5" /></svg
+          >Более 20 лет<br />опыта
+        </div>
+        <div>
+          <svg aria-hidden="true" viewBox="0 0 40 40">
+            <path d="M3 35V9h23v10M3 15h23M9 10v5m6-5v5m6-5v5M3 28h13" />
+            <circle cx="25" cy="26" r="8" />
+            <path d="m31 32 6 6" /></svg
+          >Бесплатный выезд<br />и диагностика
+        </div>
+        <div>
+          <svg aria-hidden="true" viewBox="0 0 40 40">
+            <path d="M20 2Q14 7 5 8v10q0 12 15 20 15-8 15-20V8Q26 7 20 2ZM12 19l6 6 10-11" /></svg
+          >Гарантия<br />на работы
+        </div>
+        <a href="#tv"
+          ><svg aria-hidden="true" viewBox="0 0 40 40">
+            <rect x="2" y="9" width="36" height="25" rx="4" />
+            <path d="M13 2l7 7 7-7m-17 36h20M17 16v11l9-5.5Z" /></svg
+          >«Квартирный вопрос»<br />на НТВ</a
+        >
+      </div>
+      <section id="before" class="split">
+        <div>
+          <small>До и после</small>
+          <h2>Сохранить <em>оригинал</em></h2>
+          <p>
+            Не спешите менять изделие. Во многих случаях его можно восстановить, сохранив материал, форму и
+            характер.
+          </p>
+          <p>В Реутове мы восстановили рельефные двери, отремонтировали порталы и заменили фурнитуру.</p>
+          <p class="note">Сравните двери с помощью ползунка. Снимки сделаны с разных ракурсов.</p>
+          <button class="btn" data-lead="Оценка по фото">Показать моё изделие мастеру</button>
+        </div>
+        <div class="slider">
+          <img
+            width="768"
+            height="1024"
+            loading="lazy"
+            decoding="async"
+            src="/restovratov-demo/g350.webp"
+            alt="Рельефные двери после реставрации"
+          /><img
+            width="768"
+            height="1024"
+            loading="lazy"
+            decoding="async"
+            src="/restovratov-demo/g337.webp"
+            alt="До ремонта"
+          /><b>До</b><b>После</b
+          ><i
+            ><svg aria-hidden="true" viewBox="0 0 28 24"><path d="m9 6-6 6 6 6m10-12 6 6-6 6" /></svg></i
+          ><input
+            aria-label="Доля снимка до ремонта"
+            type="range"
+            value="50"
+            aria-valuetext="До 50%, после 50%"
+          />
+        </div>
+      </section>
+      <section id="services" aria-labelledby="serviceTitle">
+        <div class="sectionLead">
+          <div>
+            <h2 id="serviceTitle">Услуги мастерской</h2>
+            <p class="section-intro">Выберите изделие, чтобы узнать о работах и получить предварительную оценку.</p>
+          </div>
+          <button class="btn" id="quiz">Подобрать услугу</button>
+        </div>
+        <div id="serviceList"></div>
+      </section>
+      <section id="projects" class="dark" aria-labelledby="projectTitle">
+        <h2 id="projectTitle">Наши работы</h2>
+        <p class="section-intro">Фотографии проектов мастерской. Выберите категорию и откройте работу, чтобы увидеть детали.</p>
+        <div id="filters" class="row" role="group" aria-label="Фильтр проектов"></div>
+        <p id="found" role="status" class="collection-count"></p>
+        <div id="cards"></div>
+      </section>
+      <section id="process" aria-labelledby="processTitle">
+        <small>Процесс реставрации</small>
+        <h2 id="processTitle">От осмотра до&nbsp;готового окна</h2>
+        <div class="processGrid">
+          <div class="phasePanel">
+            <div id="scene">
+              <img
+                width="1000"
+                height="667"
+                loading="lazy"
+                id="phase"
+                decoding="async"
+                src="/restovratov-demo/w21.webp"
+                alt="Диагностика"
+              />
+            </div>
+            <div class="phaseLegend">
+              <strong id="stageNum">01 / 08</strong
+              ><span id="phaseTitle" aria-live="polite">Диагностика</span>
+              <div class="arrows">
+                <button id="stagePrev" aria-label="Предыдущий этап"></button
+                ><button id="stageNext" aria-label="Следующий этап"></button>
+              </div>
+            </div>
+            <div class="phaseProgress"><progress aria-label="Ход реставрации" max="8" value="1"></progress><span aria-hidden="true"></span></div>
+            <p id="phaseCopy" aria-live="polite"></p>
+          </div>
+          <div id="steps" role="group" aria-label="Этапы реставрации окна"></div>
+        </div>
+      </section>
+      <section id="calc" class="tint" aria-labelledby="costTitle">
+        <div class="costHeading">
+          <small>Калькулятор</small>
+          <h2 id="costTitle">Стоимость реставрации</h2>
+          <p id="guide">
+            Укажите материал и размеры изделия в сантиметрах. Для лестницы — размер одной ступени и количество ступеней. Стоимость рассчитывается по опубликованным начальным ставкам.
+          </p>
+          <a
+            class="priceLink"
+            href="https://restovratov.ru/tseni-na-restovraciyu-price-list/"
+            target="_blank"
+            rel="noopener"
+            >Открыть прайс мастерской</a
+          >
+        </div>
+        <div class="paper">
+          <form id="estimate" aria-label="Предварительный расчёт"></form>
+          <div id="result" hidden>
+            <div class="sectionLead">
+              <h3 tabindex="-1">Ваш расчёт</h3>
+              <button class="edit" id="editCalc">Изменить</button>
+            </div>
+            <div class="quote">
+              <small>Предварительная нижняя граница</small>
+              <h3 id="sum" aria-hidden="true"></h3>
+              <span class="sr-only" id="amount" role="status"></span>
+              <p id="rate"></p>
+              <p class="diagnosis-note">Точную стоимость мастер определит после диагностики.</p>
+            </div>
+            <dl id="params"></dl>
+            <div class="actions">
+              <button type="button" class="btn" id="sendCalc">Отправить фото мастеру</button
+              ><button type="button" class="btn" id="consult">Получить консультацию</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="color" class="split">
+        <div id="sample">
+          <img width="1024" height="707" loading="lazy" alt="Образец дерева" src="/restovratov-demo/w17.webp" /><canvas
+            aria-hidden="true"
+          ></canvas>
+        </div>
+        <div>
+          <small>Визуализатор</small>
+          <h2>Подбор покрытия</h2>
+          <div id="choices"></div>
+          <div id="swatches" class="row"></div>
+          <p id="shade" role="status"></p>
+          <p>Предварительный цвет может отличаться от результата из-за освещения и особенностей материала.</p>
+          <button class="btn" id="pick">Обсудить оттенок</button>
+        </div>
+      </section>
+      <section class="tint" id="decision">
+        <h2>Реставрировать или заменить?</h2>
+        <div id="compare"></div>
+        <p>
+          Если основа прочная, её восстановление часто обходится выгоднее полной замены. Сравните сметы с
+          учётом демонтажа и отделки.
+        </p>
+      </section>
+      <section id="about">
+        <small>О мастерской</small>
+        <h2>Более 20&nbsp;лет работаем с&nbsp;деревом</h2>
+        <div class="columns workshop-columns">
+          <p>
+            Команда Алексея Тюрина работает с частными и коммерческими объектами в Москве, Подмосковье,
+            Санкт-Петербурге и других регионах России.
+          </p>
+          <p>
+            Подбираем материалы под конкретное изделие. До начала работ согласуем техническое задание и цену, по завершении даём гарантию.
+          </p>
+        </div>
+        <div class="workshop-proof"><div><strong>Более 20 лет</strong><span>опыта реставрации</span></div><div><strong>Бесплатно</strong><span>выезд, диагностика, экспертиза</span></div><div><strong>Гарантия</strong><span>на выполненные работы</span></div></div>
+      </section>
+      <section id="tv" class="dark split">
+        <img
+          width="1024"
+          height="684"
+          loading="lazy"
+          src="/restovratov-demo/w27.webp"
+          alt="Пример покраски рамы из материалов мастерской"
+        />
+        <div>
+          <small>Спецпроект на НТВ</small>
+          <h2>«Квартирный вопрос»</h2>
+          <p>
+            Исходные деревянные рамы в квартире решили сохранить. Команда сняла фурнитуру, отшлифовала дерево,
+            загерметизировала стыки и нанесла эмаль краскопультом. При сборке установили новые ручки и
+            уплотнитель.
+          </p>
+          <a class="btn" href="https://www.ntv.ru/video/2543947">Посмотреть выпуск на НТВ</a>
+        </div>
+      </section>
+      <section id="org" aria-labelledby="orgTitle">
+        <div class="orgCover">
+          <img
+            width="1187"
+            height="793"
+            loading="lazy"
+            src="/restovratov-demo/hotel.webp"
+            alt="Интерьер отеля с винтовой лестницей"
+          />
+          <div>
+            <small>Организациям</small>
+            <h2 id="orgTitle">Реставрация<br /><em>на крупных объектах</em></h2>
+          </div>
+        </div>
+        <div class="orgList">
+          <article>
+            <h3>Отели и рестораны</h3>
+            <p>Восстанавливаем двери и отделку в номерах и залах. Подбираем покрытие под интерьер.</p>
+          </article>
+          <article>
+            <h3>Офисы и банки</h3>
+            <p>Ремонтируем оконные блоки и дверные группы. Окрашиваем профили в фирменные цвета.</p>
+          </article>
+          <article>
+            <h3>Музеи и исторические здания</h3>
+            <p>По возможности сохраняем оригинальные рамы, деревянные лестницы и архитектурные детали.</p>
+          </article>
+        </div>
+        <div class="orgFoot">
+          <p>
+            Для индивидуальной сметы пришлите фотографии или техническое задание. Укажите сроки и график
+            доступа на объект.
+          </p>
+          <button class="btn" data-lead="Смета для организации">Запросить индивидуальную смету</button>
+        </div>
+      </section>
+      <section id="reviews" class="tint" aria-labelledby="reviewTitle">
+        <div>
+          <small>Отзывы</small>
+          <h2 id="reviewTitle">Что говорят заказчики</h2>
+          <p>Посмотрите отзывы клиентов о работе мастерской на Яндекс Картах.</p>
+          <a
+            href="https://yandex.ru/maps/org/restovratov/204857047091/"
+            class="btn outline"
+            target="_blank"
+            rel="noopener"
+            >Читать отзывы на Яндекс Картах</a
+          >
+        </div>
+        <article class="letterCard">
+          <img
+            width="557"
+            height="788"
+            loading="lazy"
+            src="/restovratov-demo/o12.webp"
+            alt="Скан благодарственного письма ООО «ВИТРУМ»"
+          />
+          <div>
+            <small>ООО «ВИТРУМ»</small>
+            <h3>Благодарственное письмо</h3>
+            <p class="note">Оригинал документа из материалов мастерской.</p>
+            <button id="letter" class="edit">Посмотреть письмо</button>
+          </div>
+        </article>
+      </section>
+      <section id="contacts" class="dark">
+        <small>Контакты</small>
+        <h2>Обсудим вашу задачу</h2>
+        <div class="columns">
+          <div>
+            <h3>Москва и область</h3>
+            Алтуфьевское шоссе, 27А, стр. 2
+            <p><a href="tel:+79362361000">+7 (936) 236-10-00</a></p>
+          </div>
+          <div>
+            <h3>Санкт-Петербург</h3>
+            Днепропетровская ул., 67
+            <p><a href="tel:+78124094646">+7 (812) 409-46-46</a></p>
+          </div>
+        </div>
+        <h3><a href="mailto:restovrato1@yandex.ru">restovrato1@yandex.ru</a></h3>
+        <div class="row">
+          <button class="btn" data-lead="Бесплатная консультация">Получить бесплатную консультацию</button
+          ><button class="btn outline" data-lead="Выезд мастера">Заказать выезд мастера</button>
+        </div>
+        <footer>
+          <a translate="no" class="brand" href="#top">RESTOVRATOV</a><a href="#top">Вернуться наверх</a>
+        </footer>
+      </section>
+    </main>
+    <button class="btn mobile" data-lead="Оценка по фото">
+      <svg aria-hidden="true" viewBox="0 0 24 24">
+        <path d="M3 6h4l2-3h6l2 3h4q2 0 2 2v11q0 2-2 2H3q-2 0-2-2V8q0-2 2-2Z" />
+        <circle cx="12" cy="13" r="4.3" /></svg
+      >Получить оценку
+    </button>
+    <dialog aria-labelledby="modalHeading">
+      <button id="close" aria-label="Закрыть окно">×</button>
+      <div id="inside"></div>
+    </dialog>
+  </body>
+</html>

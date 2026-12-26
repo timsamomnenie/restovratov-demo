@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#242522">
+<title>Личный кабинет клиента — RESTOVRATOV | Демо</title>
+<link rel="icon" href="/restovratov-demo/favicon.svg"><link rel="preload" href="/restovratov-demo/fonts/Lora.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/restovratov-demo/fonts/Onest.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/restovratov-demo/cabinet.css?v=1"><script defer src="/restovratov-demo/cabinet.js?v=1"></script>
+</head>
+<body>
+<a class="skip" href="#cabMain">Перейти к содержимому</a>
+<header class="cab-head"><a class="brand" href="/restovratov-demo/" translate="no"><svg aria-hidden="true" viewBox="0 0 42 48" width="32" height="38" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 44V21a18 18 0 0 1 36 0v23zm5 0V21a13 13 0 0 1 26 0v23M21 8v36M8 21h26M12 12l9 9 9-9M0 44h42"/></svg>RESTOVRATOV</a><span class="head-sub">Кабинет клиента</span><a class="back-site" href="/restovratov-demo/">На сайт</a><button type="button" class="quiet" id="logout" hidden>Выйти</button></header>
+<main id="cabMain">
+<div id="login" class="login-layout">
+  <div class="login-image"><img src="/restovratov-demo/atelier.webp" width="1920" height="1439" alt="Деревянные окна в интерьере"><div><span class="eyebrow">RESTOVRATOV</span><h2>Всё о вашей реставрации в одном месте</h2></div></div>
+  <div class="login-panel">
+    <span class="demo-label">Демонстрационная версия</span>
+    <h1>Личный кабинет клиента</h1>
+    <p>Посмотрите, как будут выглядеть ваши заявки, оценка и история работ.</p>
+    <div class="notice"><strong>Это не настоящая авторизация.</strong> Телефон, email, SMS-код и magic link пока не подключены. Доступен тестовый просмотр без личных данных.</div>
+    <button class="primary" id="enterDemo" type="button">Открыть демо-кабинет</button>
+    <p class="muted small">Тестовые данные и фото хранятся только в памяти этой вкладки и удаляются при выходе, обновлении страницы или через 30 минут бездействия.</p>
+    <p id="loginStatus" role="status" class="feedback"></p>
+  </div>
+</div>
+<div id="dashboard" hidden class="workspace">
+  <aside class="side"><div class="side-title"><span class="eyebrow">Кабинет</span><strong id="sideName">Демо-клиент</strong><span class="demo-label">Демо</span></div><nav id="cabNav" aria-label="Личный кабинет">
+    <button type="button" data-view="home" aria-current="page">Обзор</button><button type="button" data-view="requests">Мои заявки</button><button type="button" data-view="new">Новая заявка</button><button type="button" data-view="profile">Профиль</button><button type="button" data-view="contact">Связаться</button>
+  </nav><p class="side-note">Демонстрационные данные не передаются мастерской.</p></aside>
+  <div class="content">
+    <div class="demo-banner"><span class="demo-label">Демонстрационная версия</span><span>Только тестовые данные · без отправки в мастерскую</span></div>
+    <div id="view" aria-live="off"></div><p id="announce" class="sr-only" role="status"></p>
+  </div>
+</div>
+<noscript><p class="notice">Для просмотра интерактивного демо включите JavaScript. Настоящая авторизация не подключена.</p></noscript>
+</main>
+<footer class="cab-foot"><a href="/restovratov-demo/">RESTOVRATOV</a><span>Демо кабинета · не принимает реальные заявки</span><a href="/restovratov-demo/#contacts">Контакты мастерской</a></footer>
+<dialog id="photoDialog" aria-labelledby="photoTitle"><div class="photo-head"><h2 id="photoTitle">Фотография</h2><button type="button" id="photoClose" aria-label="Закрыть фото">×</button></div><div class="photo-stage"><img id="photoBig" alt=""></div><div class="photo-controls"><button type="button" id="photoPrev" aria-label="Предыдущая фотография">‹</button><span id="photoCount" role="status">Фото</span><button type="button" id="photoNext" aria-label="Следующая фотография">›</button><button type="button" id="photoZoom" aria-pressed="false">Увеличить</button></div></dialog>
+</body></html>
